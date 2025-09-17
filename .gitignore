@@ -2,6 +2,10 @@
 
 # dependencies
 node_modules/
+.expo/
+dist/
+npm-debug.log
+yarn-error.log
 
 # Expo
 .expo/
